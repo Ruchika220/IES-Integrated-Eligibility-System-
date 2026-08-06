@@ -1,0 +1,111 @@
+{
+  "info": {
+    "_postman_id": "c5b85a2b-6903-4624-aa2e-b425f03c10de",
+    "name": "eligibility-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-c5b85a2b-6903-4624-aa2e-b425f03c10de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/eligibility/evaluate - Worker Evaluate Application",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDk1ODc2MiwiZXhwIjoxNzg0OTYyMzYyfQ.9rP4Zw5_AtVMXf6fIBEnwngFdfz-865tLzhzkDcCWZSqB98gGrCxSdw8b8PWkH0Nm68u6ts9m3BGskomFAFFNQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"applicationNumber\":\"APP-20260724-840571\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/eligibility/evaluate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "eligibility",
+            "evaluate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/eligibility/application/APP-20260724-840571 - Get Application",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5OTk2NCwiZXhwIjoxNzg0OTAzNTY0fQ.7WCDiqRkRSDM25rtqzb4Ox4KVApc5Yy4rgLD_tjSaA7aObC3YRyvQLhiO67BFiLd2FwWkD6T4j7yYfm-8G8zug",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eligibility/application/APP-20260724-840571",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "eligibility",
+            "application",
+            "APP-20260724-840571"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/eligibility/3 - Get Application on ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5OTk2NCwiZXhwIjoxNzg0OTAzNTY0fQ.7WCDiqRkRSDM25rtqzb4Ox4KVApc5Yy4rgLD_tjSaA7aObC3YRyvQLhiO67BFiLd2FwWkD6T4j7yYfm-8G8zug",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eligibility/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "eligibility",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

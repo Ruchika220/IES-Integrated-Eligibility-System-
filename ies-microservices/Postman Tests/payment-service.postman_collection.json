@@ -1,0 +1,124 @@
+{
+  "info": {
+    "_postman_id": "ae80132d-3b98-4639-8ac9-45c4bc2253cf",
+    "name": "payment-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-ae80132d-3b98-4639-8ac9-45c4bc2253cf?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/payments/initiate - Initiate Payment",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"applicationNumber\": \"APP-20260724-840571\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/payments/initiate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "payments",
+            "initiate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/payments/PAY-APP-20260724-840571-9274 - Get Specific Payment",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDk1NzQ2NCwiZXhwIjoxNzg0OTYxMDY0fQ.0fd-9-SrqjewGGaM_U8NPj8HpKEgq_SoH6KzIofewhiMzZkP7SIW9p3HL4Aa0NOdG-xNP9F0fDmT1zSiTUikLg",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/payments/PAY-APP-20260724-840571-9274",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "payments",
+            "PAY-APP-20260724-840571-9274"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/payments/PAY-APP-20260724-840571-9274/complete - Complete Payment",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/payments/APP-20260724-840571/regenerate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "payments",
+            "APP-20260724-840571",
+            "regenerate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/payments/APP-20260724-840571/regenerate - Regenerate Payment",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/payments/APP-20260724-840571/regenerate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "payments",
+            "APP-20260724-840571",
+            "regenerate"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

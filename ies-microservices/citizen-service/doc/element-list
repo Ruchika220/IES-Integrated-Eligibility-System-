@@ -1,0 +1,15 @@
+com.ies.citizen_service
+com.ies.citizen_service.config
+com.ies.citizen_service.controller
+com.ies.citizen_service.dto
+com.ies.citizen_service.dto.feign
+com.ies.citizen_service.entity
+com.ies.citizen_service.enums
+com.ies.citizen_service.exception
+com.ies.citizen_service.feign
+com.ies.citizen_service.filter
+com.ies.citizen_service.mapper
+com.ies.citizen_service.repository
+com.ies.citizen_service.security
+com.ies.citizen_service.service
+com.ies.citizen_service.service.impl

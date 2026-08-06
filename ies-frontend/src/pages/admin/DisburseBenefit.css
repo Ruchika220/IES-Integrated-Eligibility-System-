@@ -1,0 +1,345 @@
+.db-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.db-header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.db-header p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.db-bulk-card {
+  background: linear-gradient(135deg, var(--sidebar-bg) 0%, #1a3352 100%);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.db-bulk-card h3 {
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.db-bulk-card p {
+  color: #bfdbfe;
+  font-size: 0.82rem;
+  max-width: 420px;
+}
+
+.db-bulk-btn {
+  background: #fff;
+  color: var(--accent-blue);
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.db-bulk-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.db-bulk-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.db-bulk-result {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.db-bulk-stat {
+  flex: 1;
+  min-width: 140px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.db-bulk-stat span:last-child {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.db-bulk-stat-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.db-bulk-stat-success .db-bulk-stat-number {
+  color: var(--status-approved-text);
+}
+
+.db-bulk-stat-pending .db-bulk-stat-number {
+  color: var(--status-pending-text);
+}
+
+.db-bulk-stat-failed .db-bulk-stat-number {
+  color: var(--status-denied-text);
+}
+
+.db-search-form {
+  display: flex;
+  gap: var(--spacing-sm);
+  max-width: 600px;
+}
+
+.db-search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.db-search-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--accent-blue-light);
+}
+
+.db-search-btn {
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.db-search-btn:hover:not(:disabled) {
+  background: var(--accent-blue-hover);
+}
+
+.db-search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.db-error {
+  background: var(--status-denied-bg);
+  color: var(--status-denied-text);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.db-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 600px;
+}
+
+.db-app-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.db-app-number {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.db-app-summary h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 4px 0 2px;
+}
+
+.db-citizen-name {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.db-warning {
+  background: var(--status-pending-bg);
+  color: var(--status-pending-text);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.db-disburse-btn {
+  background: var(--status-approved-text);
+  color: #fff;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.db-disburse-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.db-disburse-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.db-result {
+  background: var(--status-approved-bg);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.db-result-header {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--status-approved-text);
+  margin-bottom: 10px;
+}
+
+.db-detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 0.85rem;
+}
+
+.db-detail-row span:first-child {
+  color: var(--text-secondary);
+}
+
+.db-detail-row span:last-child {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Table section */
+.db-table-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.db-table-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.db-table-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+}
+
+.db-loading,
+.db-empty {
+  padding: var(--spacing-xl);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.db-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.db-table th {
+  text-align: left;
+  padding: 14px 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.db-table td {
+  padding: 12px 20px;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.db-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.db-table tbody tr:hover {
+  background: var(--bg-page);
+}
+
+.db-mono {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+}
+
+.db-tick {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--status-approved-text);
+}
+
+.db-row-run-btn {
+  background: var(--status-approved-text);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.db-row-run-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.db-row-run-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.db-not-ready {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+}

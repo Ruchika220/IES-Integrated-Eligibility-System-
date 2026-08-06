@@ -1,0 +1,267 @@
+{
+  "info": {
+    "_postman_id": "ad3dfe9b-fedf-4a75-8d23-c80c3cf976f5",
+    "name": "auth-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-ad3dfe9b-fedf-4a75-8d23-c80c3cf976f5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/auth/login - ADMIN Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"ies.admin@atomicmail.io\",\r\n    \"password\": \"ADMIN@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/register - Worker Register",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDg5MjQzNywiZXhwIjoxNzg0ODk2MDM3fQ.qe60FV_qrlHKqT5zkf2arHFnFHrhvai3fxYAmM5-n3-uaEkqe9yTYSooNwxuXZMCfMPqNZDY9rVhW23yyGsF_g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Aditya Patil\",\r\n    \"email\": \"tempak@atomicmail.io\",\r\n    \"phoneNumber\": \"8830293421\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://laptop-hjednbj4:8080/auth/reset-password - Worker Reset Password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"token\": \"06356689-d9cc-492e-88ee-bb673e8ed857\",\r\n    \"newPassword\" : \"Aditya@111\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://laptop-hjednbj4:8080/auth/reset-password",
+          "protocol": "http",
+          "host": [
+            "laptop-hjednbj4"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "reset-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/login - Worker Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"tempak@atomicmail.io\",\r\n    \"password\": \"Aditya@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/forgot-password - Forgot Password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"tempak@atomicmail.io\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/forgot-password",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "forgot-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/email/tempak@atomicmail.io - Get Data of Specific Email User",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDg5MjQzNywiZXhwIjoxNzg0ODk2MDM3fQ.qe60FV_qrlHKqT5zkf2arHFnFHrhvai3fxYAmM5-n3-uaEkqe9yTYSooNwxuXZMCfMPqNZDY9rVhW23yyGsF_g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/auth/email/tempak@atomicmail.io",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "email",
+            "tempak@atomicmail.io"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/me - Self info",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5MzA4MCwiZXhwIjoxNzg0ODk2NjgwfQ.LdtE0mwnNBIdxt5qBBHEqcxOJUlUoLkPrmjSEH2ILOckkEoV0lnJIlKGxnJ5JMBs-0C6z_OKD5OIYieG29PGeQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/auth/me",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "me"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/auth/4bf0e51c-2e2f-40fd-8dd8-92ad173c60a4/status - Change Status",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDg5MjQzNywiZXhwIjoxNzg0ODk2MDM3fQ.qe60FV_qrlHKqT5zkf2arHFnFHrhvai3fxYAmM5-n3-uaEkqe9yTYSooNwxuXZMCfMPqNZDY9rVhW23yyGsF_g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"status\":\"INACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/4bf0e51c-2e2f-40fd-8dd8-92ad173c60a4/status",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "4bf0e51c-2e2f-40fd-8dd8-92ad173c60a4",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

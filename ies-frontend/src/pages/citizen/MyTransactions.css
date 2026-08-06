@@ -1,0 +1,132 @@
+.mt-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.mt-loading {
+  padding: var(--spacing-xl);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.mt-header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.mt-header p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.mt-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.mt-filters select {
+  padding: 9px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  min-width: 180px;
+}
+
+.mt-filters select:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+}
+
+.mt-filtering-indicator {
+  font-size: 0.82rem;
+  color: var(--accent-blue);
+  font-weight: 500;
+  padding-bottom: 10px;
+}
+
+.mt-error {
+  background: var(--status-denied-bg);
+  color: var(--status-denied-text);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.mt-table-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+}
+
+.mt-empty {
+  padding: var(--spacing-xl);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.mt-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mt-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.mt-table td {
+  padding: 10px 16px;
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.mt-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.mt-table tbody tr:hover {
+  background: var(--bg-page);
+}
+
+.mt-mono {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+}
+
+.mt-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.mt-tag-yes {
+  background: var(--status-approved-bg);
+  color: var(--status-approved-text);
+}
+
+.mt-tag-no {
+  background: var(--status-pending-bg);
+  color: var(--status-pending-text);
+}

@@ -1,0 +1,18 @@
+.doc-upload-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+.doc-upload-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px; border: 1px solid #e2e2e2; border-radius: 8px;
+}
+.doc-upload-info { display: flex; flex-direction: column; gap: 4px; }
+.doc-upload-label { font-weight: 600; }
+.doc-required { color: #d32f2f; }
+.doc-upload-file { font-size: 0.85rem; color: #2e7d32; }
+.doc-upload-missing { font-size: 0.85rem; color: #999; }
+.doc-upload-actions { display: flex; gap: 8px; }
+.doc-upload-actions button, .doc-upload-btn {
+  cursor: pointer; padding: 6px 12px; border-radius: 6px; border: 1px solid #ccc;
+  background: #fff; font-size: 0.85rem;
+}
+.doc-upload-btn { display: inline-block; }
+.doc-upload-error { color: #d32f2f; margin-bottom: 12px; }
+.doc-upload-loading { color: #666; }

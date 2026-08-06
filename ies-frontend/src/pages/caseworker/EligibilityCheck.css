@@ -1,0 +1,287 @@
+.ec-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.ec-header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.ec-header p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.ec-search-form {
+  display: flex;
+  gap: var(--spacing-sm);
+  max-width: 600px;
+}
+
+.ec-search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.ec-search-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--accent-blue-light);
+}
+
+.ec-search-btn {
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ec-search-btn:hover:not(:disabled) {
+  background: var(--accent-blue-hover);
+}
+
+.ec-search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ec-error {
+  background: var(--status-denied-bg);
+  color: var(--status-denied-text);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.ec-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 600px;
+}
+
+.ec-app-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.ec-app-number {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.ec-app-summary h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 4px 0 2px;
+}
+
+.ec-citizen-name {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.ec-warning {
+  background: var(--status-pending-bg);
+  color: var(--status-pending-text);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.ec-evaluate-btn {
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.ec-evaluate-btn:hover:not(:disabled) {
+  background: var(--accent-blue-hover);
+}
+
+.ec-evaluate-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ec-result {
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.ec-result-approved {
+  background: var(--status-approved-bg);
+}
+
+.ec-result-denied {
+  background: var(--status-denied-bg);
+}
+
+.ec-result-status {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.ec-result-approved .ec-result-status {
+  color: var(--status-approved-text);
+}
+
+.ec-result-denied .ec-result-status {
+  color: var(--status-denied-text);
+}
+
+.ec-result-detail {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  margin-top: 6px;
+}
+
+/* Table section */
+.ec-table-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.ec-table-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ec-table-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+}
+
+.ec-loading,
+.ec-empty {
+  padding: var(--spacing-xl);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.ec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ec-table th {
+  text-align: left;
+  padding: 14px 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.ec-table td {
+  padding: 12px 20px;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.ec-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ec-table tbody tr:hover {
+  background: var(--bg-page);
+}
+
+.ec-mono {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+}
+
+.ec-source {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.ec-source-citizen {
+  background: var(--accent-blue-light);
+  color: var(--accent-blue);
+}
+
+.ec-source-worker {
+  background: var(--bg-page);
+  color: var(--text-secondary);
+}
+
+.ec-tick {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.ec-tick-approved {
+  color: var(--status-approved-text);
+}
+
+.ec-tick-denied {
+  color: var(--status-denied-text);
+}
+
+.ec-row-run-btn {
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ec-row-run-btn:hover:not(:disabled) {
+  background: var(--accent-blue-hover);
+}
+
+.ec-row-run-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ec-not-ready {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+}

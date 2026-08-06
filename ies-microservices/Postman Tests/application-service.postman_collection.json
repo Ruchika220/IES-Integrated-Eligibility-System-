@@ -1,0 +1,907 @@
+{
+  "info": {
+    "_postman_id": "f92c0d97-ff42-42fe-a7d9-e681a8ed49de",
+    "name": "application-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-f92c0d97-ff42-42fe-a7d9-e681a8ed49de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Self Application",
+      "item": [
+        {
+          "name": "http://localhost:8080/applications - Self Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"planId\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/my - Self Data",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"planId\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/my",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "my"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571 - Get Application by Number",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571 - Update Application Plan",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"planId\": 4,\r\n    \"remarks\": \"Changed Plan\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/summary - Application Summary",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"employmentStatus\": \"EMPLOYED\",\r\n    \"monthlySalaryIncome\": 10000,\r\n    \"monthlyBusinessIncome\": 0,\r\n    \"monthlyPropertyIncome\": 0,\r\n    \"monthlyOtherIncome\": 5000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/summary",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/bank - Add Bank Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"accountHolderName\": \"Rahul Sharma\",\r\n    \"bankName\": \"OK BANK\",\r\n    \"accountNumber\": \"577469888582\",\r\n    \"ifscCode\": \"OKBA0002001\",\r\n    \"branchName\": \"Pune Branch\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/bank",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "bank"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/bank - Get Bank Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/bank",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "bank"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/bank - Update Bank Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"accountHolderName\": \"Rahul Sharma\",\r\n    \"bankName\": \"OK BANK\",\r\n    \"accountNumber\": \"577469888582\",\r\n    \"ifscCode\": \"OKBA0002001\",\r\n    \"branchName\": \"Pashan Branch\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/bank",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "bank"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/education - Add Education Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"highestQualification\": \"HSC\",\r\n    \"universityName\": \"MSBSHSE\",\r\n    \"passingYear\": 2008,\r\n    \"percentage\": 71.7\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/education",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "education"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/education - Get Education Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/education",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "education"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/education - Update Education Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"highestQualification\": \"HSC\",\r\n    \"universityName\": \"MSBSHSE\",\r\n    \"passingYear\": 2008,\r\n    \"percentage\": 72.8\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/education",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "education"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/income - Add Income Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"employmentStatus\": \"EMPLOYED\",\r\n    \"monthlySalaryIncome\": 10000,\r\n    \"monthlyBusinessIncome\": 0,\r\n    \"monthlyPropertyIncome\": 0,\r\n    \"monthlyOtherIncome\": 5000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/income",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "income"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/income - Get Income Data",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"employmentStatus\": \"EMPLOYED\",\r\n    \"monthlySalaryIncome\": 10000,\r\n    \"monthlyBusinessIncome\": 0,\r\n    \"monthlyPropertyIncome\": 0,\r\n    \"monthlyOtherIncome\": 5000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/income",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "income"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/income - Update Income Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"employmentStatus\": \"EMPLOYED\",\r\n    \"monthlySalaryIncome\": 10000,\r\n    \"monthlyBusinessIncome\": 0,\r\n    \"monthlyPropertyIncome\": 0,\r\n    \"monthlyOtherIncome\": 8000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/income",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "income"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/family - Add Family Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"maritalStatus\": \"MARRIED\",\r\n    \"spouseName\": \"Rekha Sharma\",\r\n    \"numberOfChildren\": 2,\r\n    \"familyMembers\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/family",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "family"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/family - Update Family Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"maritalStatus\": \"MARRIED\",\r\n    \"spouseName\": \"Rita Sharma\",\r\n    \"numberOfChildren\": 2,\r\n    \"familyMembers\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/family",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "family"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/family - Get Family Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/family",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "family"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/kids - Add Kid Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"childName\": \"Ruhi Sharma\",\r\n    \"gender\": \"FEMALE\",\r\n    \"dateOfBirth\": \"2014-10-20\",\r\n    \"aadhaarNumber\": \"120504080918\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/kids",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "kids"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/kids - Get Kids Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/kids",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "kids"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/kids/5 - Update Kid Data",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NjkxMywiZXhwIjoxNzg0OTAwNTEzfQ.hg0mmzWglWP0MnUc593hVibVRDJ1MZ1aA_NcnKZ1NJUu49-Q_XNb4DvCl6DU2VWfHlmdOriyHTiWGb1RpF_gmw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"childName\": \"Riya Sharma\",\r\n    \"gender\": \"FEMALE\",\r\n    \"dateOfBirth\": \"2014-10-20\",\r\n    \"aadhaarNumber\": \"120504080918\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/kids/5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "kids",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/applications/APP-20260724-840571/submit - Submit Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDkyMTY0MywiZXhwIjoxNzg0OTI1MjQzfQ.iaaMbXVZZnnHoXu_5ca8KHDbP2Zptev4rS-L0qcm_xQyBrLNRNEr-kIqsaDU-PhzDVWVWfhprdRCVqFRouBjLQ",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/applications/APP-20260724-840571/submit",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "applications",
+                "APP-20260724-840571",
+                "submit"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:8080/applications - Get all Applications",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NzEwNiwiZXhwIjoxNzg0OTAwNzA2fQ.NMx_PjbJ8mVCe3EjVXztq0OhqeiF5y_puXJYWwgjGqri6Tg_iRaBUqc4OCVp-8sTiFHsOJJLlcLqfsn2htB77g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/applications",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "applications"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/applications/status/DRAFT - Get all Application for Specific Status",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NzEwNiwiZXhwIjoxNzg0OTAwNzA2fQ.NMx_PjbJ8mVCe3EjVXztq0OhqeiF5y_puXJYWwgjGqri6Tg_iRaBUqc4OCVp-8sTiFHsOJJLlcLqfsn2htB77g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/applications/status/DRAFT",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "applications",
+            "status",
+            "DRAFT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/applications/citizen/16 - Get all Applications of Citizen",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NzEwNiwiZXhwIjoxNzg0OTAwNzA2fQ.NMx_PjbJ8mVCe3EjVXztq0OhqeiF5y_puXJYWwgjGqri6Tg_iRaBUqc4OCVp-8sTiFHsOJJLlcLqfsn2htB77g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/applications/citizen/16",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "applications",
+            "citizen",
+            "16"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

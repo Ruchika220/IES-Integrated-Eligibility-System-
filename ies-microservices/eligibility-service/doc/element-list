@@ -1,0 +1,15 @@
+com.ies.eligibility_service
+com.ies.eligibility_service.config
+com.ies.eligibility_service.controller
+com.ies.eligibility_service.dto
+com.ies.eligibility_service.dto.feign
+com.ies.eligibility_service.entity
+com.ies.eligibility_service.enums
+com.ies.eligibility_service.exception
+com.ies.eligibility_service.feign
+com.ies.eligibility_service.filter
+com.ies.eligibility_service.mapper
+com.ies.eligibility_service.repository
+com.ies.eligibility_service.security
+com.ies.eligibility_service.service
+com.ies.eligibility_service.service.impl

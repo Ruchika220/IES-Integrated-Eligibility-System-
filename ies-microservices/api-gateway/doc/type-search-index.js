@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.ies.api_gateway","l":"ApiGatewayApplication"},{"p":"com.ies.api_gateway.config","l":"CorsConfig"}];updateSearchResults();

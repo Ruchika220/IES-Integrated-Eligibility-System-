@@ -1,0 +1,261 @@
+{
+  "info": {
+    "_postman_id": "55b64942-5ce0-4535-a462-25a7fa05eaf0",
+    "name": "citizen-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-55b64942-5ce0-4535-a462-25a7fa05eaf0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/citizens/register - Self Register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\" : \"Rahul Sharma\",\r\n    \"email\": \"rahul.test@atomicmail.io\",\r\n    \"phoneNumber\": \"8412801200\",\r\n    \"password\": \"Rahul@123\",\r\n    \"portalAccess\": \"true\",\r\n    \"dob\": \"1990-05-15\",\r\n    \"gender\": \"MALE\",\r\n    \"aadhaarNumber\": \"120614071608\",\r\n    \"address\": \"Panchawati, Pashan\",\r\n    \"city\": \"Pune\",\r\n    \"state\": \"Maharashtra\",\r\n    \"pincode\": \"411008\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/citizens/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://laptop-hjednbj4:8080/auth/login - Citizen Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"rahul.test@atomicmail.io\",\r\n    \"password\": \"Rahul@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens - Worker Assisted Register",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NDczMiwiZXhwIjoxNzg0ODk4MzMyfQ.j2XDojI9TLtgGQeevPl9IrDAj7v7RlFjr6s4VO3mZ8didcMfG2FD0w60N0fZzk9iPaN9h5OVKvEOceO2fZvvnw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\" : \"Neha Gupta\",\r\n    \"phoneNumber\": \"8412808000\",\r\n    \"portalAccess\": \"false\",\r\n    \"dob\": \"1993-05-15\",\r\n    \"gender\": \"FEMALE\",\r\n    \"aadhaarNumber\": \"180914071608\",\r\n    \"address\": \"Panchawati, Pashan\",\r\n    \"city\": \"Pune\",\r\n    \"state\": \"Maharashtra\",\r\n    \"pincode\": \"411008\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/citizens",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens - Get all Citizens",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NDczMiwiZXhwIjoxNzg0ODk4MzMyfQ.j2XDojI9TLtgGQeevPl9IrDAj7v7RlFjr6s4VO3mZ8didcMfG2FD0w60N0fZzk9iPaN9h5OVKvEOceO2fZvvnw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/citizens",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens/16 - Get Citizen with ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NDczMiwiZXhwIjoxNzg0ODk4MzMyfQ.j2XDojI9TLtgGQeevPl9IrDAj7v7RlFjr6s4VO3mZ8didcMfG2FD0w60N0fZzk9iPaN9h5OVKvEOceO2fZvvnw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/citizens/16",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens",
+            "16"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens/me - Get Self Data",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWh1bC50ZXN0QGF0b21pY21haWwuaW8iLCJyb2xlIjoiQ0lUSVpFTiIsInVzZXJJZCI6IjYxZWNiNjhjLWQ1ZmMtNGUxNy04OTFmLWE2NzhhMjAxOWIyZCIsImlhdCI6MTc4NDg5NDcwMSwiZXhwIjoxNzg0ODk4MzAxfQ.eYrl8_derU-oaZaviDOpDO6aSFSeQWgIoMP0jv3eexoUkkrwndijAn3egTe_HbCwTkpX_EZDuSTsiiIqaQMsWw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/citizens/me",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens",
+            "me"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens/user/61ecb68c-d5fc-4e17-891f-a678a2019b2d - Get Citizen Data Based on UserID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NDczMiwiZXhwIjoxNzg0ODk4MzMyfQ.j2XDojI9TLtgGQeevPl9IrDAj7v7RlFjr6s4VO3mZ8didcMfG2FD0w60N0fZzk9iPaN9h5OVKvEOceO2fZvvnw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/citizens/user/61ecb68c-d5fc-4e17-891f-a678a2019b2d",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens",
+            "user",
+            "61ecb68c-d5fc-4e17-891f-a678a2019b2d"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/citizens/number/CIT000001 - Get Citizen Data based on Citizen Number",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZW1wYWtAYXRvbWljbWFpbC5pbyIsInJvbGUiOiJDQVNFX1dPUktFUiIsInVzZXJJZCI6IjRiZjBlNTFjLTJlMmYtNDBmZC04ZGQ4LTkyYWQxNzNjNjBhNCIsImlhdCI6MTc4NDg5NDczMiwiZXhwIjoxNzg0ODk4MzMyfQ.j2XDojI9TLtgGQeevPl9IrDAj7v7RlFjr6s4VO3mZ8didcMfG2FD0w60N0fZzk9iPaN9h5OVKvEOceO2fZvvnw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/citizens/number/CIT000001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "citizens",
+            "number",
+            "CIT000001"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

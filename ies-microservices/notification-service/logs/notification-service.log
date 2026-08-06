@@ -1,0 +1,71 @@
+2026-08-01T16:52:42.042+05:30  INFO 14228 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Starting NotificationServiceApplication using Java 25.0.2 with PID 14228 (D:\IES-main\IES-main\ies-microservices\notification-service\target\classes started by Lenovo in D:\IES-main\IES-main\ies-microservices\notification-service)
+2026-08-01T16:52:42.049+05:30 DEBUG 14228 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Running with Spring Boot v3.5.16, Spring v6.2.19
+2026-08-01T16:52:42.050+05:30  INFO 14228 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-08-01T16:52:42.093+05:30  INFO 14228 --- [notification-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-01T16:52:42.093+05:30  INFO 14228 --- [notification-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[default], label=null, version=null, state=null
+2026-08-01T16:52:42.776+05:30  INFO 14228 --- [notification-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0cfc8780-5773-3eae-91aa-76201df4209b
+2026-08-01T16:52:43.042+05:30  INFO 14228 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-08-01T16:52:43.053+05:30  INFO 14228 --- [notification-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-01T16:52:43.054+05:30  INFO 14228 --- [notification-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-08-01T16:52:43.107+05:30  INFO 14228 --- [notification-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-01T16:52:43.107+05:30  INFO 14228 --- [notification-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1011 ms
+2026-08-01T16:52:43.913+05:30  INFO 14228 --- [notification-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-08-01T16:52:43.937+05:30  WARN 14228 --- [notification-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-08-01T16:52:43.946+05:30  INFO 14228 --- [notification-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-08-01T16:52:43.996+05:30  INFO 14228 --- [notification-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-08-01T16:52:44.011+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-08-01T16:52:44.014+05:30  INFO 14228 --- [notification-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-08-01T16:52:44.020+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-08-01T16:52:44.020+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-08-01T16:52:44.021+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-08-01T16:52:44.021+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-08-01T16:52:44.021+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-08-01T16:52:44.021+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-08-01T16:52:44.021+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-08-01T16:52:44.215+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-08-01T16:52:44.216+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-08-01T16:52:44.218+05:30  INFO 14228 --- [notification-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-08-01T16:52:44.218+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785583364218 with initial instances count: 2
+2026-08-01T16:52:44.220+05:30  INFO 14228 --- [notification-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application NOTIFICATION-SERVICE with eureka with status UP
+2026-08-01T16:52:44.222+05:30  INFO 14228 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785583364222, current=UP, previous=STARTING]
+2026-08-01T16:52:44.222+05:30  INFO 14228 --- [notification-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/LAPTOP-HJEDNBJ4.mshome.net:notification-service:8088: registering service...
+2026-08-01T16:52:44.241+05:30  INFO 14228 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-08-01T16:52:44.243+05:30  INFO 14228 --- [notification-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-08-01T16:52:44.261+05:30  INFO 14228 --- [notification-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/LAPTOP-HJEDNBJ4.mshome.net:notification-service:8088 - registration status: 204
+2026-08-01T16:52:44.265+05:30  INFO 14228 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Started NotificationServiceApplication in 2.842 seconds (process running for 3.24)
+2026-08-01T17:02:24.854+05:30  INFO 9784 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Starting NotificationServiceApplication using Java 25.0.2 with PID 9784 (D:\IES-main\IES-main\ies-microservices\notification-service\target\classes started by Lenovo in D:\IES-main\IES-main\ies-microservices\notification-service)
+2026-08-01T17:02:24.855+05:30 DEBUG 9784 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Running with Spring Boot v3.5.16, Spring v6.2.19
+2026-08-01T17:02:24.857+05:30  INFO 9784 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-08-01T17:02:24.931+05:30  INFO 9784 --- [notification-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-01T17:02:24.931+05:30  INFO 9784 --- [notification-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[default], label=null, version=null, state=null
+2026-08-01T17:02:27.363+05:30  INFO 9784 --- [notification-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0cfc8780-5773-3eae-91aa-76201df4209b
+2026-08-01T17:02:28.227+05:30  INFO 9784 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-08-01T17:02:28.259+05:30  INFO 9784 --- [notification-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-01T17:02:28.260+05:30  INFO 9784 --- [notification-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-08-01T17:02:28.463+05:30  INFO 9784 --- [notification-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-01T17:02:28.464+05:30  INFO 9784 --- [notification-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3531 ms
+2026-08-01T17:02:30.957+05:30  INFO 9784 --- [notification-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-08-01T17:02:31.108+05:30  WARN 9784 --- [notification-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-08-01T17:02:31.137+05:30  INFO 9784 --- [notification-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-08-01T17:02:31.338+05:30  INFO 9784 --- [notification-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-08-01T17:02:31.392+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-08-01T17:02:31.399+05:30  INFO 9784 --- [notification-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-08-01T17:02:31.419+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-08-01T17:02:31.420+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-08-01T17:02:31.420+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-08-01T17:02:31.420+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-08-01T17:02:31.421+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-08-01T17:02:31.421+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-08-01T17:02:31.421+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-08-01T17:02:32.221+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-08-01T17:02:32.226+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-08-01T17:02:32.229+05:30  INFO 9784 --- [notification-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-08-01T17:02:32.232+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785583952231 with initial instances count: 2
+2026-08-01T17:02:32.241+05:30  INFO 9784 --- [notification-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application NOTIFICATION-SERVICE with eureka with status UP
+2026-08-01T17:02:32.243+05:30  INFO 9784 --- [notification-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785583952243, current=UP, previous=STARTING]
+2026-08-01T17:02:32.246+05:30  INFO 9784 --- [notification-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/LAPTOP-HJEDNBJ4.mshome.net:notification-service:8088: registering service...
+2026-08-01T17:02:32.281+05:30  INFO 9784 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-08-01T17:02:32.285+05:30  INFO 9784 --- [notification-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-08-01T17:02:32.359+05:30  INFO 9784 --- [notification-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/LAPTOP-HJEDNBJ4.mshome.net:notification-service:8088 - registration status: 204
+2026-08-01T17:02:32.488+05:30  INFO 9784 --- [notification-service] [main] c.i.n.NotificationServiceApplication     : Started NotificationServiceApplication in 8.876 seconds (process running for 9.578)
+2026-08-01T17:07:31.441+05:30  INFO 9784 --- [notification-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

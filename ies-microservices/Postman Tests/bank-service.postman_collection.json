@@ -1,0 +1,413 @@
+{
+  "info": {
+    "_postman_id": "4fd89edb-5b18-42b4-a732-5f6ef08d4127",
+    "name": "bank-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-4fd89edb-5b18-42b4-a732-5f6ef08d4127?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:9000/accounts - Create Bank Account",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"accountHolderName\": \"Nita Roy\",\r\n    \"bankName\": \"OK Bank\",\r\n    \"ifscCode\": \"OKBK0002002\",\r\n    \"accountType\": \"SAVINGS\",\r\n    \"openingBalance\": 50000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/accounts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "accounts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/accounts - Get all Accounts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/accounts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "accounts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/accounts/042382587900 - Get Specific Account",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/accounts/042382587900",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "accounts",
+            "042382587900"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/accounts/042382587900 - Update Account",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"accountHolderName\": \"Nita Ray\",\r\n    \"ifscCode\": \"OKBK0002002\",\r\n    \"status\": \"BLOCKED\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/accounts/042382587900",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "accounts",
+            "042382587900"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/accounts/042382587900 - Delete Account",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://localhost:9000/accounts/042382587900",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "accounts",
+            "042382587900"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/bank/debit - Debit Amount",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"accountNumber\": \"577469888582\",\r\n    \"amount\": 2000,\r\n    \"paymentMode\": \"BANK_TRANSFER\",\r\n    \"remarks\": \"Bank Transfer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/bank/debit",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "bank",
+            "debit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/bank/credit - Credit Amount",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"accountNumber\": \"577469888582\",\r\n    \"amount\": 2000,\r\n    \"paymentMode\": \"BANK_TRANSFER\",\r\n    \"remarks\": \"Bank Transfer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/bank/credit",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "bank",
+            "credit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/bank/transfer - Transfer Amount",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fromAccount\": \"500400300200\",\r\n    \"amount\": 2000,\r\n    \"toAccount\": \"577469888582\",\r\n    \"remarks\": \"IES Transfer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/bank/transfer",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "bank",
+            "transfer"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/upi/register - Register UPI",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"accountNumber\": \"042382587900\",\r\n    \"upiId\": \"nita@okbank\",\r\n    \"provider\": \"OKBANK\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/upi/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "upi",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/upi/set-pin - Set UPI Pin",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"upiId\": \"nita@okbank\",\r\n    \"upiPin\": \"2468\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/upi/set-pin",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "upi",
+            "set-pin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/upi/nita@okbank - Get UPI Data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/upi/nita@okbank",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "upi",
+            "nita@okbank"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/upi/pay - Pay with UPI",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"senderUpiId\": \"nita@okbank\",\r\n    \"receiverUpiId\": \"rahul@okbank\",\r\n    \"upiPin\": \"2468\",\r\n    \"amount\": 4000,\r\n    \"remarks\": \"UPI Transfer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9000/upi/pay",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "upi",
+            "pay"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/transactions/reference/TXN-20260724213223-E19C72 - Transaction from Referance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/transactions/reference/TXN-20260724213223-E19C72",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "transactions",
+            "reference",
+            "TXN-20260724213223-E19C72"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/transactions/account/577469888582 - All Transactions of Account",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/transactions/account/577469888582",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "transactions",
+            "account",
+            "577469888582"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/transactions/upi/nita@okbank - All Transactions for UPI",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/transactions/upi/nita@okbank",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "transactions",
+            "upi",
+            "nita@okbank"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:9000/transactions/account/577469888582/mini-statement - Account Mini Statement",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:9000/transactions/account/577469888582/mini-statement",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "transactions",
+            "account",
+            "577469888582",
+            "mini-statement"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

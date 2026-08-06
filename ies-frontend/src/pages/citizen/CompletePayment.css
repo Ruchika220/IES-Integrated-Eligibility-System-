@@ -1,0 +1,126 @@
+.cp-page {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cp-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-xl);
+  width: 100%;
+  max-width: 420px;
+}
+
+.cp-header h1 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.cp-header p {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.cp-error {
+  background: var(--status-denied-bg);
+  color: var(--status-denied-text);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.cp-mode-tabs {
+  display: flex;
+  background: var(--bg-page);
+  border-radius: var(--radius-md);
+  padding: 4px;
+  margin-bottom: var(--spacing-md);
+  gap: 4px;
+}
+
+.cp-mode-tab {
+  flex: 1;
+  padding: 8px 10px;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.cp-mode-active {
+  background: var(--accent-blue);
+  color: #fff;
+}
+
+.cp-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.cp-form input {
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.cp-form input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--accent-blue-light);
+}
+
+.cp-submit-btn {
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 4px;
+  transition: background 0.2s ease;
+}
+
+.cp-submit-btn:hover:not(:disabled) {
+  background: var(--accent-blue-hover);
+}
+
+.cp-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cp-success-card h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--status-approved-text);
+  margin-bottom: var(--spacing-md);
+  text-align: center;
+}
+
+.cp-detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border-color);
+  font-size: 0.88rem;
+}
+
+.cp-detail-row span:first-child {
+  color: var(--text-secondary);
+}
+
+.cp-detail-row span:last-child {
+  color: var(--text-primary);
+  font-weight: 600;
+}

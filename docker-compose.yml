@@ -1,0 +1,158 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_ROOT_HOST: '%'
+      MYSQL_USER: ${DB_USERNAME}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    ports:
+      - "3306:3306"
+    healthcheck: # ADDED: Prevents backend services from connecting too early
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "${DB_USERNAME}", "-p${DB_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  eureka-server:
+    build: ./ies-microservices/eureka-server
+    ports:
+      - "8761:8761"
+    healthcheck: # ADDED: Wait until discovery dashboard is accessible
+      test: ["CMD", "curl", "-f", "http://localhost:8761/actuator/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  config-server:
+    build: ./ies-microservices/config-server
+    environment:
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      FRONTEND_URL: ${FRONTEND_URL}
+    depends_on:
+      eureka-server:
+        condition: service_healthy # FIXED: Only starts when Eureka is up
+    ports:
+      - "8888:8888"
+    healthcheck: # ADDED: Wait until config endpoints are available
+      test: ["CMD", "curl", "-f", "http://localhost:8888/actuator/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api-gateway:
+    build: ./ies-microservices/api-gateway
+    depends_on:
+      eureka-server:
+        condition: service_healthy
+      config-server:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+
+  auth-service:
+    build: ./ies-microservices/auth-service
+    environment:
+      FRONTEND_URL: ${FRONTEND_URL}
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  citizen-service:
+    build: ./ies-microservices/citizen-service
+    environment:
+      FRONTEND_URL: ${FRONTEND_URL}
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  application-service:
+    build: ./ies-microservices/application-service
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  plan-service:
+    build: ./ies-microservices/plan-service
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  eligibility-service:
+    build: ./ies-microservices/eligibility-service
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  payment-service:
+    build: ./ies-microservices/payment-service
+    environment:
+      GOV_ACC: ${GOV_ACC}
+      GOV_UPI: ${GOV_UPI}
+      FRONTEND_URL: ${FRONTEND_URL}
+    depends_on:
+      config-server: # Matches correct naming pattern
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  benefit-service:
+    build: ./ies-microservices/benefit-service
+    environment:
+      GOV_ACC: ${GOV_ACC}
+    depends_on:
+      config-server:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+
+  notification-service:
+    build: ./ies-microservices/notification-service
+    environment:
+      MAIL_USERNAME: ${MAIL_USERNAME}
+      MAIL_PASSWORD: ${MAIL_PASSWORD}
+    depends_on:
+      config-server:
+        condition: service_healthy
+
+  report-service:
+    build: ./ies-microservices/report-service
+    depends_on:
+      config-server:
+        condition: service_healthy
+
+  bank-service:
+    build: "./ies-microservices/Bank Services/bank-service"
+    environment:
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "9000:9000"
+
+  frontend:
+    build: ./ies-frontend
+    ports:
+      - "5173:80" # Maps local Windows port 5173 to Nginx port 80 container side
+    depends_on:
+      - api-gateway
+
+volumes:
+  mysql-data:

@@ -1,0 +1,50 @@
+{
+  "info": {
+    "_postman_id": "47f59cef-b1de-4487-90d3-6a6d4c7863c6",
+    "name": "benefit-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52793373",
+    "_collection_link": "https://go.postman.co/collection/52793373-47f59cef-b1de-4487-90d3-6a6d4c7863c6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/benefits/disburse - Send Benefits",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpZXMuYWRtaW5AYXRvbWljbWFpbC5pbyIsInJvbGUiOiJBRE1JTiIsInVzZXJJZCI6IjMxMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCIsImlhdCI6MTc4NDk2MDIyOCwiZXhwIjoxNzg0OTYzODI4fQ.Q-58EH5lD5mVBBpO-Ra4unB2FYaXJVBQIfvspp9tVbzXSR4K-E2BHox_dJncPiSvVZhF--PcwjF2mOW0jFPYcw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"applicationNumber\":\"APP-20260724-840571\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/benefits/disburse",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "benefits",
+            "disburse"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
